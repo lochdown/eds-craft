@@ -2,7 +2,7 @@
 
 ## Overview
 
-A responsive content card that surfaces random knowledge entries from the Wikipedia Random Summary API. Primary engagement driver for the Intellectus discovery platform, authored via EDS document-based tables.
+A responsive content card that surfaces random knowledge entries from the Wikipedia Random Summary API. Primary engagement driver for the Intellectus discovery platform, authored via EDS document-based tables
 
 ## Files
 
